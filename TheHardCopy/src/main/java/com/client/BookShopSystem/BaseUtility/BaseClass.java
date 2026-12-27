@@ -17,7 +17,12 @@ public class BaseClass extends MasterBaseClass {
 	public void afterMethodConfigMethod() {
 //		hp.logOut();
 		System.out.println("user LogOut...");
-System.out.println("hi.........");
+		System.out.println("Master");
+		
+
+
 	}
+	
+	
 
 }
