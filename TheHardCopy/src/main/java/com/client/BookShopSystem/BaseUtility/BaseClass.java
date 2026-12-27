@@ -3,8 +3,6 @@ package com.client.BookShopSystem.BaseUtility;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
-import com.client.BookShopSystem.ObjectRepository.LoginPage;
-
 public class BaseClass extends MasterBaseClass {
 	
 	@BeforeMethod(alwaysRun = true)
@@ -19,7 +17,7 @@ public class BaseClass extends MasterBaseClass {
 	public void afterMethodConfigMethod() {
 //		hp.logOut();
 		System.out.println("user LogOut...");
-
+System.out.println("hi.........");
 	}
 
 }
